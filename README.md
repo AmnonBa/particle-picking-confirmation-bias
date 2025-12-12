@@ -8,7 +8,7 @@ Code accompanying the paper
 > Available at: https://arxiv.org/abs/2507.03951
 
 This repository contains MATLAB and Python scripts that reproduce the main synthetic experiments in the paper:
-- A pedagogical **“famous physicists”** toy example illustrating confirmation bias in 2D.
+- The physicists toy example illustrating confirmation bias in 2D.
 - Bias propagation to **3D reconstruction** (cryo-ET–style subtomogram averaging).
 - Bias propagation to **2D classification / GMM-EM** (cryo-EM style).
 - An experiment with a **deep-learning–based particle picker (Topaz)** on pure-noise micrographs.
