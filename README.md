@@ -298,4 +298,3 @@ If you use this code in your work, please cite the associated paper:
 ## 9. License
 
 This code is intended for research and educational use.  
-A formal license (e.g., MIT or BSD) can be added as `LICENSE` in the repository; until then, please contact the authors for questions about redistribution or commercial use.
